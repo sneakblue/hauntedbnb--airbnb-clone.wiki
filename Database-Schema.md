@@ -1,1 +1,1 @@
-Database Schema
+![Database Schema](https://github.com/sneakblue/hauntedbnb--airbnb-clone/blob/main/frontend/public/hauntbnb_database_schema.JPG)
